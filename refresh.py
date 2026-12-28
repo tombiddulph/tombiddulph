@@ -36,6 +36,10 @@ def upstream():
             merged = item["pull_request"]["merged_at"]
             rows[url] = (merged, f"{match[1]}/{match[2]}#{match[3]}", item["title"])
         if rows and len(rows) == result["total_count"]:
+            rows = {url: row for url, row in rows.items()
+                    if not url.lower().startswith("https://github.com/cleavera/canola/pull/")}
+            if not rows:
+                raise ValueError("No featured upstream PRs found")
             return sorted(rows.items(), key=lambda row: row[1][0], reverse=True)
         if len(result["items"]) < 100:
             break

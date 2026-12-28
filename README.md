@@ -24,14 +24,13 @@ That first problem led me to write an Azure Service Bus emulator. Then I wrote a
 - **[SemanticBlazor](https://github.com/strakamichal/SemanticBlazor/pull/19)** — Built a reusable Semantic UI header component for Blazor.
 
 <details>
-<summary>View all merged upstream pull requests</summary>
+<summary>View merged upstream pull requests</summary>
 
 <!-- upstream:start -->
 - 2026-08-16 · [open-telemetry/opentelemetry-collector-contrib#49399](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/49399) — \[exporter/azuremonitor\] add configurable HTTP success mapping
 - 2024-08-05 · [strakamichal/SemanticBlazor#19](https://github.com/strakamichal/SemanticBlazor/pull/19) — Add header component
 - 2023-11-01 · [open-telemetry/opentelemetry-dotnet#4881](https://github.com/open-telemetry/opentelemetry-dotnet/pull/4881) — \[repo\] Update dotnet format ci job
 - 2023-09-26 · [open-telemetry/opentelemetry-dotnet#4882](https://github.com/open-telemetry/opentelemetry-dotnet/pull/4882) — \[sdk\] Allow \`/\` in metric instrument names
-- 2021-12-03 · [cleavera/canola#37](https://github.com/cleavera/canola/pull/37) — Updated seed values feature
 <!-- upstream:end -->
 
 </details>
