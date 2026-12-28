@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 226" width="900" height="226" role="img" aria-labelledby="title">
+  <title id="title">Tom Biddulph · .NET engineer in Leeds, UK</title>
+  <rect width="900" height="226" rx="15" fill="#101923"/>
+  <path d="M0 43H900" stroke="#293645"/>
+  <circle cx="26" cy="22" r="6" fill="#ff766f"/>
+  <circle cx="47" cy="22" r="6" fill="#ffc961"/>
+  <circle cx="68" cy="22" r="6" fill="#62dca2"/>
+  <g font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" fill="#eaf2fa">
+    <text x="450" y="28" text-anchor="middle" font-size="16" fill="#afc1d5">terminal.tommyb.dev</text>
+    <text x="26" y="81" font-size="22"><tspan fill="#68e3c2">tom@pasture</tspan><tspan fill="#90bcff"> ~ </tspan>❯ whoami</text>
+    <text x="25" y="131" font-size="38" font-weight="bold">Tom Biddulph</text>
+    <text x="27" y="166" font-size="22" fill="#bcd2ec">.NET engineer · Leeds, UK</text>
+    <text x="27" y="204" font-size="18" fill="#68e3c2" id="activity">servicebus-lite v0.2.0  ·  AMQP 1.0  ·  SQLite  ·  Blazor</text>
+    <path d="M697 159l33-87h16l-33 87z" fill="#38536e"/>
+    <path d="M762 83l34 33-34 33" stroke="#68e3c2" stroke-width="12" stroke-linejoin="round" fill="none"/>
+    <path d="M809 150h40" stroke="#90bcff" stroke-width="11"/>
+  </g>
+</svg>
