@@ -1,4 +1,4 @@
-[![Tom Biddulph, .NET engineer in Leeds, UK. Open my interactive terminal portfolio.](terminal.svg)](https://terminal.tommyb.dev)
+[![Tom Biddulph, .NET engineer in Leeds, UK. Open my interactive terminal portfolio.](terminal.svg?v=2)](https://terminal.tommyb.dev)
 
 I build distributed systems in .NET. I like being able to reproduce a messaging bug on my laptop and follow a request across queues and workers in production.
 
